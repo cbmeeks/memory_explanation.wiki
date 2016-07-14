@@ -1,6 +1,3 @@
-# Memory Explanation
-General information on different memory types for the JVM.
-
 ## Eden Space (heap)
 The pool from which memory is initially allocated for most objects.
 
